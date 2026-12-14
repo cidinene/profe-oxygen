@@ -1,6 +1,7 @@
 # Oxygen
 
-Oxygen es una aplicación web para registrar tus desplazamientos diarios (coche, autobús, tren, bicicleta o a pie) y calcular la huella de carbono que generan. Se usa como proyecto de ejemplo en los cursos de DevOps y de Puesta en Producción Segura: es pequeña, pero tiene un frontend, una API, una base de datos y autenticación con JWT, que es justo lo que hace falta para construir un pipeline completo.
+Oxygen es una aplicación web para registrar tus desplazamientos diarios (coche, autobús, tren, bicicleta o a pie) y calcular la huella de carbono que generan. Se usa como proyecto de ejemplo en los cursos de DevOps y de Puesta en Producción Segura: es pequeña, pero tiene un frontend, una API, una base de datos y autenticación con JWT, que es justo lo que hace falta para construir un pipeline completo. 
+NOTA : La aplicación contiene fallos de seguridad importantes que se resuelven a lo largo de la clase.
 
 > **Plantilla del curso.** Este repositorio es la plantilla `pps-cifpaviles/plantilla-oxygen`. Crea tu copia con:
 >
